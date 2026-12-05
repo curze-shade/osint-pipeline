@@ -1,0 +1,48 @@
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Secrets & Configs
+.env
+.env.*
+*.pem
+*.key
+secrets.json
+config.local.*
+
+# Python & ML
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.ipynb_checkpoints/
+# smth
+*.bin
+*.safetensors
+*.pt
+*.onnx
+models/
+
+# Databases & Data Dumps 
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.sql
+*.csv
+*.parquet
+*.json
+# JSON examples
+!examples/*.json
+data/
+volumes/
+neo4j_data/
+qdrant_storage/
+clickhouse_data/
+
+# Logs
+*.log
+logs/
